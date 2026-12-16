@@ -8,8 +8,6 @@ Senior undergrad at **SUSTech** (Shenzhen). I work on **humanoid robots**: getti
 - **Vision-language-action models** · learning policies from vision and language
 - **3D scene understanding** · scene graphs and 3D reconstruction for robots
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution chart" width="100%">
-
 ### 📫 Contact
 
 Open to research collaboration. Email: **jzx005xyz@163.com**
