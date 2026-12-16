@@ -1,6 +1,6 @@
 name: profile art
 
-# Redraws the 3D contribution chart and the contribution snake once a day.
+# Redraws the 3D contribution chart once a day.
 on:
   schedule:
     - cron: "0 16 * * *" # 00:00 in Shenzhen
@@ -25,19 +25,3 @@ jobs:
           git add -A profile-3d-contrib
           git diff --cached --quiet || git commit -m "Update 3D contribution chart"
           git push
-
-  snake:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-      - uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
